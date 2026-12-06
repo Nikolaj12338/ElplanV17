@@ -1,0 +1,113 @@
+ELPLAN - installerbar app (PWA), udgave 17
+
+NYT I UDGAVE 17
+Spotberegner: gem flere raekker pr. rum. Skriv Rum (fx Koekken) og Raekke (fx langs vaeggen), tryk Gem i oversigt.
+  Spotoversigten viser alle raekker samlet pr. rum med laengde, antal, afstand mellem og fra vaeg. Redigér eller slet en raekke.
+  Gemmes i projektet og kommer med som side i PDF-rapporten (kan slaas fra under Med i PDF-rapporten).
+
+NYT I UDGAVE 16
+Funktionen Til tavle er fjernet igen.
+
+NYT I UDGAVE 15
+Kabelplan (til tavlen) er nu helt selvstaendig og har intet med tegningen at goere: Fil > Kabelplan (eller Menu > Kabler).
+  Tryk + Kabel, skriv fx Kabel 1 koekken og vaelg type (3G1,5 / 3G2,5 / 5G1,5 / 5G2,5 / Jordkabel). Kommer med i PDF-rapporten.
+Gem-knap: filen hedder nu projektnavn rev. 1, naeste gang rev. 2 osv. (taelleren gemmes i projektet). Paa iPhone: Gem i Filer > OneDrive.
+  Hver gem laver en ny fil, saa du faar en versionshistorik og ingen overskrives.
+
+NYT I UDGAVE 14 (afloest af 15)
+Gem-knap oeverst.
+
+NYT I UDGAVE 13
+Reference, maalinger (prikker, linjer og afstandstekst) skalerer nu med tegningen ved zoom.
+Huskeliste og andre vinduer foelger tastaturet paa telefon, saa feltet ikke skjules.
+Kontrolrapport: Tjekliste og Maalinger pr. gruppe er fjernet fra rapporten og PDF'en.
+PDF-rapport: tegnforklaringen staar under plantegningen og daekker ikke laengere tegningen.
+
+NYT I UDGAVE 12
+Tekst foelger zoom: ledningsnavne (G1, G2 osv.), symbolnavne, egen tekst og maaleetiketter skalerer nu med tegningen, ligesom symbolerne.
+Foto-markoerer viser kun et nummer paa tegningen (ikke titlen). Tryk paa markoeren (Vaelg- eller Foto-vaerktoej) for at se foto og note.
+  Tryk paa et foto for at se det stort. "Rediger" aabner redigering.
+Huskeliste: Fil > Huskeliste (eller Menu > Husk). Punkter delt i Foer start, Under arbejdet og Foer aflevering, med stjerne for vigtigt,
+  afkrydsning, forslag og projektnoter. Gemmes sammen med projektet.
+Kontrollisten: Visuel kontrol og Afproevning er fjernet (ogsaa fra gamle projekter). Egne punkter beholdes.
+
+NYT I UDGAVE 11
+Kogeplade koerer paa 2 faser (L1+L2, L1+L3 eller L2+L3). Sikringen haeves automatisk, hvis et apparat ellers overbelaster.
+Hvidevarer: overskuelig oversigt over kabler, apparater og faser under Menu > Beregn.
+Foto-vaerktoej (nederst): tryk paa en stikkontakt eller et vilkaarligt sted paa tegningen. Tag/vaelg foto og skriv note.
+  Markoeren vises som en orange cirkel med nummer. Fotos gemmes i projektet.
+Kontrolrapport: Menu > Rapport (eller Fil > Kontrolrapport). Oplysninger, tjekliste, maalinger pr. gruppe og noter.
+  "Lav PDF-rapport" laver en PDF med tegning, hvidevarer, tjekliste, maalinger, noter og en side til hvert foto
+  med billede, note og pil der viser hvor det er paa tegningen.
+
+NYT I UDGAVE 10
+Symboler har nu samme stoerrelse i forhold til tegningen uanset zoom (ligesom i eksporten). Symbolnavne er stoerre og tydeligere.
+Hvidevareberegner: Menu > Beregn > Hvidevarer (eller Fil > Hvidevareberegner). Lav kabler (5-leder, 3 faser),
+  tilfoej apparater, og se belastning pr. fase (L1, L2, L3) og pr. sikring. "Foreslaa fordeling" finder en god fordeling,
+  og et tip foreslaar det bedste flyt. Gemmes sammen med projektet.
+
+NYT I UDGAVE 9
+Symbolfilen gemmer ogsaa hvilke symboler du har skjult, saa de forbliver skjulte paa nye enheder.
+
+NYT I UDGAVE 8
+Faste symboler: Fil > Symboler > "Gem mine symboler som fil" giver filen egne-symboler.json.
+  Laeg den paa GitHub sammen med index.html (og skift VERSION i sw.js). Saa er symbolerne en fast del af appen
+  og dukker op paa alle enheder, ogsaa efter at ikonet er slettet og installeret igen.
+  "Hent fra fil" lader dig laese en symbolfil ind paa en enhed uden at bruge GitHub.
+
+NYT I UDGAVE 7
+Naar du har markeret noget, skjules symbolraekken og vaerktoejslinjen, saa redigeringsbaren er alene i bunden. Tryk Faerdig for at faa dem tilbage.
+
+NYT I UDGAVE 6
+Kompakt til iPhone: mindre knapper og vaerktoejslinjer, drop-down erstattet af smaa knapper, mere plads til tegningen.
+Lavet af Nikolaj Ebbesen, (c) 2026 Nikolaj Ebbesen. Alle rettigheder forbeholdes.
+
+NYT I UDGAVE 5
+Spotberegner: Menu > Spots. Skriv rummets laengde og antal spots. Halv afstand til vaeg, hel afstand imellem.
+  "Ekstra ind fra vaeggen" skubber alle spots ind, og afstanden imellem regnes om.
+
+NYT I UDGAVE 4
+Ledninger: bloede kurver i stedet for skarpe knaek (knappen "Skarpe hjoerner" giver ret linje igen).
+Grupper: vaelg gruppe 1-8 (eller skriv egen) foer du tegner, eller paa en valgt ledning. Hver gruppe har sin farve
+  og vises som G1, G2 osv. Materialelisten og tegnforklaringen viser meter pr. gruppe.
+Sektioner: tryk paa linjen mellem to punkter, eller brug "Sektion"-knapperne, og vaelg "Slet sektion".
+  Ledningen deles saa i to.
+Tekst: boks (ramme eller fyldt) i valgfri farve. Tryk "Faerdig" (eller retur) for at afslutte teksten.
+Roter tegning: knappen med pilen (top hoejre i tegnefladen) eller Fil > Roter tegning. 90 grader eller finjustering.
+  Symboler, ledninger og skala drejes med.
+
+INDHOLD
+index.html          selve appen
+symboler.js         ALLE indbyggede symboler (her retter du dem, se nedenfor)
+sw.js               gor, at appen virker uden net
+manifest.webmanifest, icons/    ikon og appnavn
+pdfjs/              PDF-laeser (bruges kun, nar du abner en PDF)
+
+OPDATERING PA GITHUB (ny udgave over den gamle)
+1. Pak zip-filen ud pa en computer.
+2. Gå til dit repository pa github.com > Add file > Upload files.
+3. Traek ALLE filer og mapperne icons og pdfjs ind. Tryk Commit changes.
+4. Pa telefonen: luk appen helt og abn den igen med net. Abn den evt. to gange, sa den nye udgave er hentet.
+   Hvis den gamle udgave bliver ved med at komme: slet ikonet og installer igen fra Safari.
+Dine projekter ligger i telefonen og forsvinder ikke ved opdatering.
+
+SADAN RETTER DU SYMBOLER
+Nem vej, uden at redigere filer:
+  Fil > Symboler > Tilfoj eget symbol fra billede. Vaelg et billede (PNG, JPG eller SVG) af symbolet,
+  skriv et navn og tryk Tilfoj. Under Alle symboler kan du ogsa skjule de indbyggede symboler, du ikke bruger.
+I filen:
+  Abn symboler.js i en teksteditor. Hvert symbol er en kort liste af streger og cirkler. Forklaringen staar
+  overst i filen. Ret, upload filen til GitHub, og skift VERSION i sw.js til et nyt navn (fx elplan-v12).
+
+PDF
+Fil > Ny fra billede eller PDF. Vaelg side, og skriv evt. malestok (fx 100 for 1:100), sa er tegningen
+malfast med det samme. Kontroller altid med Kalibrer, da en udskrift ikke altid er i fuld storrelse.
+
+PROJEKTER
+Tryk pa projektnavnet oeverst til venstre. Her kan du abne, omdobe, kopiere og slette projekter.
+Alt gemmes i telefonens browser-lager. Brug Fil > Gem projekt som fil som sikkerhedskopi.
+(Projektfiler indeholder ogsa dine egne symboler.)
+
+INSTALLATION FORSTE GANG
+iPhone (Safari): abn adressen, tryk pa del-ikonet, vaelg Fojt til hjemmeskaerm.
+Android (Chrome): menu > Installer app.
